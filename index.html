@@ -6,6 +6,9 @@
 <title>frank2b – B2B-Kunden finden</title>
 <meta name="description" content="Ich finde eure Geschäftskunden: Händler, Firmenkunden, Partner und Key Accounts in DACH und Europa. Gemeinsam aufbauen, umsetzen, mit Intro übergeben.">
 <link rel="canonical" href="https://frank2b.com/">
+<link rel="alternate" hreflang="de" href="https://frank2b.com/">
+<link rel="alternate" hreflang="en" href="https://frank2b.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://frank2b.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -188,6 +191,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 @media(max-width:860px){.hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:320px}}
 @media(max-width:600px){.row2{grid-template-columns:minmax(0,1fr)}.nav nav{display:none}.logo small{display:none}}
 
+.lang{display:flex;gap:2px;font-size:14px;font-weight:600;order:2}.lang a{text-decoration:none;padding:8px 9px;border-radius:8px;opacity:.6}.lang a:hover{opacity:1}.lang a[aria-current]{opacity:1;background:var(--sage)}
+@media(max-width:600px){.nav .wrap{gap:10px}.nav .btn.pri{padding:0 14px;min-height:42px;font-size:15px}.lang a{padding:6px 7px}}
 .view{display:none}.view.on{display:block}
 .steps4{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .steps4 li{border-top:3px solid var(--accent);padding-top:16px}
@@ -237,6 +242,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     <a href="#start">Start</a><a href="#ueber-mich">Über mich</a><a href="#zusammenarbeit">Zusammenarbeit</a>
   </nav>
   <a class="btn pri" href="#projekt-check">Projekt-Check</a>
+  <div class="lang" aria-label="Sprache"><a href="/" hreflang="de" lang="de" aria-current="true">DE</a><a href="/en/" hreflang="en" lang="en" id="lang-alt">EN</a></div>
 </div></header>
 
 <main>
@@ -448,7 +454,7 @@ const d=new URLSearchParams();for(const [k,v] of new FormData(f)){if(!k.startsWi
 try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;ok.classList.add('show');f.reset()}
 catch(_){document.getElementById('err').classList.add('show');btn.disabled=false}});
 const views=['start','ueber-mich','zusammenarbeit','projekt-check','impressum','datenschutz'];
-const show=()=>{const h=(location.hash||'#start').slice(1);const v=views.includes(h)?h:'start';document.querySelectorAll('.view').forEach(el=>el.classList.toggle('on',el.id==='v-'+v));document.querySelectorAll('.nav nav a').forEach(a=>a.style.background=a.getAttribute('href')==='#'+v?'var(--sage)':'');window.scrollTo(0,0)};
+const show=()=>{const h=(location.hash||'#start').slice(1);const v=views.includes(h)?h:'start';document.querySelectorAll('.view').forEach(el=>el.classList.toggle('on',el.id==='v-'+v));document.querySelectorAll('.nav nav a').forEach(a=>a.style.background=a.getAttribute('href')==='#'+v?'var(--sage)':'');window.scrollTo(0,0);{const la=document.getElementById('lang-alt'),LM={start:'start','ueber-mich':'about',zusammenarbeit:'working-together','projekt-check':'project-check',impressum:'imprint',datenschutz:'privacy'};if(la)la.href='/en/#'+LM[v]}};
 window.addEventListener('hashchange',show);show();
 /* hero picture: product -> four customer groups -> three steps */
 const hs=document.getElementById('hero');
