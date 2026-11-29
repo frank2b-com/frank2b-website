@@ -193,6 +193,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 
 .lang{display:flex;gap:2px;font-size:14px;font-weight:600;order:2}.lang a{text-decoration:none;padding:8px 9px;border-radius:8px;opacity:.6}.lang a:hover{opacity:1}.lang a[aria-current]{opacity:1;background:var(--sage)}
 @media(max-width:600px){.nav .wrap{gap:10px}.nav .btn.pri{padding:0 14px;min-height:42px;font-size:15px}.lang a{padding:6px 7px}}
+.nl{background:var(--sage)}.nl .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,64px);align-items:center}.nl h2{margin:6px 0 10px}.nl .eyebrow{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#B8440A;margin:0}.nl p{margin:0;color:var(--mute)}.nl form{background:transparent;padding:0;gap:12px}.nl .row{display:flex;gap:10px}.nl .row input{flex:1}.nl .row .btn{flex:none}.nl .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--mute);line-height:1.45}.nl .consent input{position:static;opacity:1;width:20px;height:20px;min-height:0;flex:none;margin-top:1px;accent-color:#E8590C;padding:0}.nl .consent a{color:inherit}.nl .msg{display:none;font-size:15px;font-weight:600;padding:12px 14px;border-radius:10px;background:var(--bg)}.nl .msg.show{display:block}.nl .msg.bad{background:#fbe3d6}
+@media(max-width:760px){.nl .wrap{grid-template-columns:1fr}.nl .row{flex-direction:column}}
 .view{display:none}.view.on{display:block}
 .steps4{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .steps4 li{border-top:3px solid var(--accent);padding-top:16px}
@@ -400,11 +402,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
   <p>You can message me directly using the WhatsApp button. WhatsApp (WhatsApp Ireland Limited, Dublin, a Meta company) is only opened when you click it. WhatsApp then processes your phone number, message content and usage data under its own terms; a transfer to the USA is possible. The legal basis for my processing of your message is Art. 6(1)(b) and (f) GDPR. If you do not want this, you can reach me by e-mail or phone.</p>
   <h3>7. External links</h3>
   <p>The website contains links to LinkedIn and to my pitch. These services are only accessed when you click them; the privacy terms of the respective provider then apply.</p>
-  <h3>8. Your rights</h3>
+  <h3>8. Newsletter</h3>
+  <p>If you sign up for the newsletter, I process your e-mail address, the chosen language and the time of sign-up in order to send you the newsletter. The legal basis is your consent (Art. 6(1)(a) GDPR, § 174 Austrian Telecommunications Act 2021). The sign-up is transmitted via Netlify’s form function and stored in my Google Workspace (Google Ireland Limited, Dublin). You can withdraw your consent at any time, via the unsubscribe link in every newsletter or by e-mail to info@frank2b.com. Your address is then deleted.</p>
+  <h3>9. Your rights</h3>
   <p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection. Simply contact me at the e-mail address above. If you believe that the processing of your data violates data protection law, you can lodge a complaint with the Austrian Data Protection Authority: Barichgasse 40–42, 1030 Vienna, <a href="https://www.dsb.gv.at" target="_blank" rel="noopener">www.dsb.gv.at</a>.</p>
 </div></section>
 </div>
 </main>
+<section class="band nl" aria-labelledby="nl-h"><div class="wrap">
+  <div><p class="eyebrow">Newsletter</p><h2 id="nl-h">Stay in the loop.</h2><p>Short updates on B2B sales, new routes to business customers and examples from practice. No spam, unsubscribe at any time.</p></div>
+  <form id="nl" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+    <input type="hidden" name="form-name" value="newsletter"><input type="hidden" name="sprache" value="en">
+    <p hidden><label>Do not fill in <input name="bot-field"></label></p>
+    <div class="row"><label for="nl-e" style="position:absolute;left:-9999px">E-mail address</label><input id="nl-e" type="email" name="email" placeholder="name@company.com" autocomplete="email" required><button class="btn pri" type="submit">Subscribe</button></div>
+    <label class="consent"><input type="checkbox" name="einwilligung" value="ja" required><span>I want to receive the frank2b newsletter by e-mail. I can withdraw my consent at any time. More in the <a href="#privacy">privacy policy</a>.</span></label>
+    <p class="msg" id="nl-msg" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
 
 <footer><div class="wrap">
   <span><a href="#imprint">Legal notice</a> · <a href="#privacy">Privacy</a></span>
@@ -483,5 +497,6 @@ hs.innerHTML=h;
 
 }
 </script>
+<script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Please enter your e-mail address and tick the box.';m.className='msg show bad';return}const d=new URLSearchParams(new FormData(f));try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;m.textContent='Thank you! Your sign-up has arrived.';m.className='msg show';f.reset()}catch(_){m.textContent='Sorry, that did not work. Please write to me at info@frank2b.com.';m.className='msg show bad'}})})()</script>
 </body>
 </html>
