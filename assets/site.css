@@ -234,6 +234,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .todo{border:2px dashed var(--accent);border-radius:12px;padding:12px 16px;margin:18px 0 22px;background:light-dark(#FFF4EC,#2a1a10)}
 .todo::before{content:"Dein Beispiel, Frank";display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:4px}
 .todo p{font-size:16px;margin:0}
+.practice{border-left:4px solid var(--ink);background:light-dark(#fff,#1c1a18);border-radius:0 12px 12px 0;padding:14px 18px;margin:18px 0 22px}
+.practice::before{content:"Aus meiner Praxis";display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:4px}
+.practice p{font-size:17px;margin:0}
+.practice mark{background:#FCE3D3;color:#111;padding:0 3px;border-radius:3px}
 .plan{width:100%;border-collapse:collapse;margin:8px 0 24px;font-size:16px}
 .plan th,.plan td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .plan th{font-weight:700}
