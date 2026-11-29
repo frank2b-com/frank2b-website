@@ -6,10 +6,14 @@ const CAL = "https://calendly.com/frank2b/30min";
 const LI = "https://www.linkedin.com/in/frank-ellerkamm/";
 const SENDER = { name: "Frank Ellerkamm | frank2b", email: "frank@frank2b.com" };
 
+const LOGO = "https://frank2b.com/brand/frank2b-icon-signatur.png";
 const sig = (home, homeLabel) =>
-  `<p>Frank Ellerkamm | frank2b<br>building business. opening doors.<br>` +
+  `<table cellpadding="0" cellspacing="0" border="0"><tr>` +
+  `<td style="padding-right:12px;vertical-align:middle"><img src="${LOGO}" width="72" height="30" alt="frank2b"></td>` +
+  `<td style="border-left:2px solid #E8590C;padding-left:12px;vertical-align:middle">` +
+  `Frank Ellerkamm | frank2b<br>building business. opening doors.<br>` +
   `+43 677 63463661 | <a href="mailto:frank@frank2b.com">frank@frank2b.com</a><br>` +
-  `<a href="${home}">${homeLabel}</a> | <a href="${LI}">LinkedIn</a></p>`;
+  `<a href="${home}">${homeLabel}</a> | <a href="${LI}">LinkedIn</a></td></tr></table>`;
 
 const MAILS = {
   de: {
