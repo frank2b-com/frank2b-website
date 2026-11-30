@@ -235,6 +235,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .todo::before{content:"Dein Beispiel, Frank";display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:4px}
 .todo p{font-size:16px;margin:0}
 .practice{border-left:4px solid var(--ink);background:light-dark(#fff,#1c1a18);border-radius:0 12px 12px 0;padding:14px 18px;margin:18px 0 22px}
+.practice:lang(en)::before{content:"From my experience"}
 .practice::before{content:"Aus meiner Praxis";display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:4px}
 .practice p{font-size:17px;margin:0}
 .practice mark{background:#FCE3D3;color:#111;padding:0 3px;border-radius:3px}
