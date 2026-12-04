@@ -54,7 +54,7 @@
       <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/frank-ellerkamm/">linkedin.com/in/frank-ellerkamm</a></div>
     </div>
   </div>
-  <form id="f" name="projekt-check" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+  <form id="f" name="projekt-check" method="POST" novalidate>
     <input type="hidden" name="form-name" value="projekt-check">
     <p hidden><label>Do not fill in <input name="bot-field"></label></p>
     <input type="hidden" name="wen"><input type="hidden" name="bereiche"><input type="hidden" name="tempo">
@@ -82,7 +82,7 @@
 </main>
 <section class="band nl" aria-labelledby="nl-h"><div class="wrap">
   <div><p class="eyebrow">Newsletter</p><h2 id="nl-h">Stay in the loop.</h2><p>Short updates on B2B sales, new routes to business customers and examples from practice. No spam, unsubscribe at any time.</p></div>
-  <form id="nl" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+  <form id="nl" name="newsletter" method="POST" novalidate>
     <input type="hidden" name="form-name" value="newsletter"><input type="hidden" name="sprache" value="en">
     <p hidden><label>Do not fill in <input name="bot-field"></label></p>
     <div class="row"><label for="nl-e" style="position:absolute;left:-9999px">E-mail address</label><input id="nl-e" type="email" name="email" placeholder="name@company.com" autocomplete="email" required><button class="btn pri" type="submit">Subscribe</button></div>
@@ -104,12 +104,12 @@ f.addEventListener('submit',async e=>{e.preventDefault();if(!f.reportValidity())
 ['wen','bereiche','tempo'].forEach(n=>{f.elements[n].value=[...f.querySelectorAll('input[name="_'+n+'"]:checked')].map(i=>i.value).join(', ')});
 const btn=f.querySelector('button[type=submit]');btn.disabled=true;document.getElementById('err').classList.remove('show');
 const d=new URLSearchParams();for(const [k,v] of new FormData(f)){if(!k.startsWith('_'))d.append(k,v)}
-try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;ok.classList.add('show');f.reset()}
+try{const r=await fetch('/api/projekt-check',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;ok.classList.add('show');f.reset()}
 catch(_){document.getElementById('err').classList.add('show');btn.disabled=false}});
 }
 
 }
 </script>
-<script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Please enter your e-mail address and tick the box.';m.className='msg show bad';return}const d=new URLSearchParams(new FormData(f));try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;m.textContent='Thank you! Your sign-up has arrived.';m.className='msg show';f.reset()}catch(_){m.textContent='Sorry, that did not work. Please write to me at info@frank2b.com.';m.className='msg show bad'}})})()</script>
+<script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Please enter your e-mail address and tick the box.';m.className='msg show bad';return}const d=new URLSearchParams(new FormData(f));try{const r=await fetch('/api/newsletter',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;m.textContent='Thank you! Your sign-up has arrived.';m.className='msg show';f.reset()}catch(_){m.textContent='Sorry, that did not work. Please write to me at info@frank2b.com.';m.className='msg show bad'}})})()</script>
 </body>
 </html>

@@ -54,7 +54,7 @@
       <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/frank-ellerkamm/">linkedin.com/in/frank-ellerkamm</a></div>
     </div>
   </div>
-  <form id="f" name="projekt-check" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+  <form id="f" name="projekt-check" method="POST" novalidate>
     <input type="hidden" name="form-name" value="projekt-check">
     <p hidden><label>Nicht ausfüllen <input name="bot-field"></label></p>
     <input type="hidden" name="wen"><input type="hidden" name="bereiche"><input type="hidden" name="tempo">
@@ -82,7 +82,7 @@
 </main>
 <section class="band nl" aria-labelledby="nl-h"><div class="wrap">
   <div><p class="eyebrow">Newsletter</p><h2 id="nl-h">Bleibt auf dem Laufenden.</h2><p>Kurze Updates zu B2B-Vertrieb, neuen Wegen zu Geschäftskunden und Beispielen aus der Praxis. Kein Spam, jederzeit abbestellbar.</p></div>
-  <form id="nl" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+  <form id="nl" name="newsletter" method="POST" novalidate>
     <input type="hidden" name="form-name" value="newsletter"><input type="hidden" name="sprache" value="de">
     <p hidden><label>Nicht ausfüllen <input name="bot-field"></label></p>
     <div class="row"><label for="nl-e" style="position:absolute;left:-9999px">E-Mail-Adresse</label><input id="nl-e" type="email" name="email" placeholder="name@firma.at" autocomplete="email" required><button class="btn pri" type="submit">Anmelden</button></div>
@@ -104,12 +104,12 @@ f.addEventListener('submit',async e=>{e.preventDefault();if(!f.reportValidity())
 ['wen','bereiche','tempo'].forEach(n=>{f.elements[n].value=[...f.querySelectorAll('input[name="_'+n+'"]:checked')].map(i=>i.value).join(', ')});
 const btn=f.querySelector('button[type=submit]');btn.disabled=true;document.getElementById('err').classList.remove('show');
 const d=new URLSearchParams();for(const [k,v] of new FormData(f)){if(!k.startsWith('_'))d.append(k,v)}
-try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;ok.classList.add('show');f.reset()}
+try{const r=await fetch('/api/projekt-check',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;ok.classList.add('show');f.reset()}
 catch(_){document.getElementById('err').classList.add('show');btn.disabled=false}});
 }
 
 }
 </script>
-<script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Bitte E-Mail-Adresse eintragen und Häkchen setzen.';m.className='msg show bad';return}const d=new URLSearchParams(new FormData(f));try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;m.textContent='Danke! Die Anmeldung ist angekommen.';m.className='msg show';f.reset()}catch(_){m.textContent='Das hat leider nicht geklappt. Schreibt mir bitte an info@frank2b.com.';m.className='msg show bad'}})})()</script>
+<script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Bitte E-Mail-Adresse eintragen und Häkchen setzen.';m.className='msg show bad';return}const d=new URLSearchParams(new FormData(f));try{const r=await fetch('/api/newsletter',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;m.textContent='Danke! Die Anmeldung ist angekommen.';m.className='msg show';f.reset()}catch(_){m.textContent='Das hat leider nicht geklappt. Schreibt mir bitte an info@frank2b.com.';m.className='msg show bad'}})})()</script>
 </body>
 </html>

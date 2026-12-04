@@ -59,7 +59,7 @@
 </main>
 <section class="band nl" aria-labelledby="nl-h"><div class="wrap">
   <div><p class="eyebrow">Newsletter</p><h2 id="nl-h">Stay in the loop.</h2><p>Short updates on B2B sales, new routes to business customers and examples from practice. No spam, unsubscribe at any time.</p></div>
-  <form id="nl" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+  <form id="nl" name="newsletter" method="POST" novalidate>
     <input type="hidden" name="form-name" value="newsletter"><input type="hidden" name="sprache" value="en">
     <p hidden><label>Do not fill in <input name="bot-field"></label></p>
     <div class="row"><label for="nl-e" style="position:absolute;left:-9999px">E-mail address</label><input id="nl-e" type="email" name="email" placeholder="name@company.com" autocomplete="email" required><button class="btn pri" type="submit">Subscribe</button></div>
@@ -72,6 +72,6 @@
   <span><a href="/en/guide/">Guide</a> · <a href="/en/imprint/">Legal notice</a> · <a href="/en/privacy/">Privacy</a></span>
   <span>building business. opening doors.</span>
 </div></footer>
-<script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Please enter your e-mail address and tick the box.';m.className='msg show bad';return}const d=new URLSearchParams(new FormData(f));try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;m.textContent='Thank you! Your sign-up has arrived.';m.className='msg show';f.reset()}catch(_){m.textContent='Sorry, that did not work. Please write to me at info@frank2b.com.';m.className='msg show bad'}})})()</script>
+<script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Please enter your e-mail address and tick the box.';m.className='msg show bad';return}const d=new URLSearchParams(new FormData(f));try{const r=await fetch('/api/newsletter',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;m.textContent='Thank you! Your sign-up has arrived.';m.className='msg show';f.reset()}catch(_){m.textContent='Sorry, that did not work. Please write to me at info@frank2b.com.';m.className='msg show bad'}})})()</script>
 </body>
 </html>

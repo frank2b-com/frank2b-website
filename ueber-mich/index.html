@@ -55,7 +55,7 @@
 </main>
 <section class="band nl" aria-labelledby="nl-h"><div class="wrap">
   <div><p class="eyebrow">Newsletter</p><h2 id="nl-h">Bleibt auf dem Laufenden.</h2><p>Kurze Updates zu B2B-Vertrieb, neuen Wegen zu Geschäftskunden und Beispielen aus der Praxis. Kein Spam, jederzeit abbestellbar.</p></div>
-  <form id="nl" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+  <form id="nl" name="newsletter" method="POST" novalidate>
     <input type="hidden" name="form-name" value="newsletter"><input type="hidden" name="sprache" value="de">
     <p hidden><label>Nicht ausfüllen <input name="bot-field"></label></p>
     <div class="row"><label for="nl-e" style="position:absolute;left:-9999px">E-Mail-Adresse</label><input id="nl-e" type="email" name="email" placeholder="name@firma.at" autocomplete="email" required><button class="btn pri" type="submit">Anmelden</button></div>
@@ -68,6 +68,6 @@
   <span><a href="/ratgeber/">Ratgeber</a> · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></span>
   <span>building business. opening doors.</span>
 </div></footer>
-<script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Bitte E-Mail-Adresse eintragen und Häkchen setzen.';m.className='msg show bad';return}const d=new URLSearchParams(new FormData(f));try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;m.textContent='Danke! Die Anmeldung ist angekommen.';m.className='msg show';f.reset()}catch(_){m.textContent='Das hat leider nicht geklappt. Schreibt mir bitte an info@frank2b.com.';m.className='msg show bad'}})})()</script>
+<script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Bitte E-Mail-Adresse eintragen und Häkchen setzen.';m.className='msg show bad';return}const d=new URLSearchParams(new FormData(f));try{const r=await fetch('/api/newsletter',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d.toString()});if(!r.ok)throw 0;m.textContent='Danke! Die Anmeldung ist angekommen.';m.className='msg show';f.reset()}catch(_){m.textContent='Das hat leider nicht geklappt. Schreibt mir bitte an info@frank2b.com.';m.className='msg show bad'}})})()</script>
 </body>
 </html>
