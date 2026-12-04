@@ -254,3 +254,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .rg-card span{display:block;color:var(--mute)}
 .rg-card .rg-kicker{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);font-weight:700}
 .rg-card em{display:inline-block;margin-top:12px;font-style:normal;font-weight:700}
+/* frank2b pages v2 */
+.stat{background:#111;color:#F7F5F0}
+.stat .wrap{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:16px 48px;align-items:center}
+.stat-big b{display:block;font-size:clamp(72px,11vw,140px);line-height:.9;font-weight:700;color:var(--accent);letter-spacing:-.02em}
+.stat-big span{display:block;font-size:clamp(18px,2vw,24px);font-weight:600;margin-top:8px}
+.stat p{font-size:18px;line-height:1.55;color:#d9d4ca;max-width:620px;margin:0}
+.stat-row{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 40px;border-top:1px solid #2c2a27;padding-top:20px}
+.stat-row b{font-size:22px}.stat-row span{display:block;color:#b3aea4;font-size:14px}
+@media(max-width:760px){.stat .wrap{grid-template-columns:minmax(0,1fr)}}
+.view{display:block}
+.nav nav a[aria-current=page]{background:var(--sage)}
+.rg-kicker{color:var(--blue-ink)!important}
