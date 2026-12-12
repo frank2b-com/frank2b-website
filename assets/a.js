@@ -39,7 +39,7 @@
   document.addEventListener('visibilitychange', function () {
     if (document.hidden) { end(); since = 0; } else { since = Date.now(); }
   });
-  window.addEventListener('pagehide', function () { if (!document.hidden) end(); });
+  window.addEventListener('pagehide', end);
 
   document.addEventListener('click', function (ev) {
     var el = ev.target && ev.target.closest ? ev.target.closest('a,button') : null;
