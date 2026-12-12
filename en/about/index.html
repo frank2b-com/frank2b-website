@@ -69,6 +69,6 @@
   <span>building business. opening doors.</span>
 </div></footer>
 <script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Please enter your e-mail address and tick the box.';m.className='msg show bad';return}if(f.elements['bot-field']&&f.elements['bot-field'].value)return;const d={access_key:'dab11794-0c93-44b5-9b9d-b8a1b5e0a846',from_name:'frank2b Website',subject:'Neue Newsletter-Anmeldung: '+f.email.value,email:f.email.value,sprache:(f.elements.sprache&&f.elements.sprache.value)||document.documentElement.lang,einwilligung:'ja',zeitpunkt:new Date().toISOString(),botcheck:''};try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});if(!r.ok)throw 0;m.textContent='Thank you! Your sign-up has arrived.';m.className='msg show';f.reset()}catch(_){m.textContent='Sorry, that did not work. Please write to me at info@frank2b.com.';m.className='msg show bad'}})})()</script>
-<script src="/assets/consent.js" defer></script>
+<script src="/assets/a.js" defer></script>
 </body>
 </html>
