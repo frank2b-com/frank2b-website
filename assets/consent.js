@@ -1,7 +1,7 @@
 /* frank2b: Einwilligung für Microsoft Clarity (Besucheranalyse mit Cookies).
    Clarity wird erst geladen, wenn Besucher zustimmen. Ohne CLARITY_ID erscheint kein Banner. */
 (function () {
-  var CLARITY_ID = '';
+  var CLARITY_ID = 'zrvqeabrm5';
   var KEY = 'f2b-consent';
   var MAX_AGE = 1000 * 60 * 60 * 24 * 180; // nach 6 Monaten erneut fragen
   var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
