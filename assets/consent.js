@@ -6,13 +6,13 @@
   var MAX_AGE = 1000 * 60 * 60 * 24 * 180; // nach 6 Monaten erneut fragen
   var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
   var T = en ? {
-    title: 'Cookies for site analytics',
-    text: 'With your consent I use Microsoft Clarity to see how this site is used (clicks, scrolling, anonymised session recordings), so I can improve it. Visitor numbers without cookies are counted either way.',
-    more: 'Privacy policy', href: '/en/privacy/', yes: 'Accept', no: 'Decline', settings: 'Cookie settings'
+    title: 'Cookies',
+    text: 'I use cookies to understand how this website is used and to keep improving it. It is your choice.',
+    more: 'Learn more', href: '/en/privacy/', yes: 'Accept', no: 'Decline', settings: 'Cookie settings'
   } : {
-    title: 'Cookies für die Besucheranalyse',
-    text: 'Mit eurer Einwilligung nutze ich Microsoft Clarity, um zu sehen, wie die Seite genutzt wird (Klicks, Scrollen, anonymisierte Sitzungsaufzeichnungen), und sie zu verbessern. Besucherzahlen ohne Cookies werden in jedem Fall gezählt.',
-    more: 'Datenschutzerklärung', href: '/datenschutz/', yes: 'Akzeptieren', no: 'Ablehnen', settings: 'Cookie-Einstellungen'
+    title: 'Cookies',
+    text: 'Ich verwende Cookies, um zu verstehen, wie die Website genutzt wird, und sie laufend zu verbessern. Ihr entscheidet, ob ihr zustimmt.',
+    more: 'Mehr erfahren', href: '/datenschutz/', yes: 'Akzeptieren', no: 'Ablehnen', settings: 'Cookie-Einstellungen'
   };
 
   function read() {
