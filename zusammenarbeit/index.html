@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zusammenarbeit und häufige Fragen | frank2b</title>
-<meta name="description" content="So arbeiten wir zusammen: Fixpreis, Tagessatz, erfolgsbasiert oder Retainer. Für Startups und KMU, die Händler, Vertriebspartner und Firmenkunden gewinnen wollen. Mit Antworten auf häufige Fragen.">
+<title>Zusammenarbeit | B2B Vertriebsaufbau &amp; Business Development | frank2b</title>
+<meta name="description" content="frank2b unterstützt dich beim Aufbau und Ausbau deines B2B Vertriebs. Von der Potenzialanalyse über die Strategie bis zur operativen Umsetzung und langfristigen Partnerschaft.">
 <link rel="canonical" href="https://frank2b.com/zusammenarbeit/">
 <link rel="alternate" hreflang="de" href="https://frank2b.com/zusammenarbeit/">
 <link rel="alternate" hreflang="en" href="https://frank2b.com/en/working-together/">
@@ -15,8 +15,8 @@
 <meta name="theme-color" content="#111111">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://frank2b.com/zusammenarbeit/">
-<meta property="og:title" content="Zusammenarbeit und häufige Fragen | frank2b">
-<meta property="og:description" content="So arbeiten wir zusammen: Fixpreis, Tagessatz, erfolgsbasiert oder Retainer. Für Startups und KMU, die Händler, Vertriebspartner und Firmenkunden gewinnen wollen. Mit Antworten auf häufige Fragen.">
+<meta property="og:title" content="Zusammenarbeit | B2B Vertriebsaufbau &amp; Business Development | frank2b">
+<meta property="og:description" content="frank2b unterstützt dich beim Aufbau und Ausbau deines B2B Vertriebs. Von der Potenzialanalyse über die Strategie bis zur operativen Umsetzung und langfristigen Partnerschaft.">
 <meta property="og:image" content="https://frank2b.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -41,25 +41,97 @@
 
 <main>
 <div class="view on" id="v-zusammenarbeit">
-<section class="band"><div class="wrap">
-  <div class="head"><h2 style="font-size:clamp(32px,4vw,48px)">Zusammenarbeit</h2><p>Vier Modelle, auch kombinierbar. Den Preis legen wir nach dem Projekt-Check offen auf den Tisch.</p></div>
-  <div class="models" id="models"><div class="model"><h3>Fixpreis</h3><p>Klares Ziel, fester Umfang.</p></div><div class="model"><h3>Tagessatz</h3><p>Genau die Tage, die ihr braucht.</p></div><div class="model"><h3>Erfolgsbasiert</h3><p>Provision auf Abschlüsse, oft mit kleinem Fixum.</p></div><div class="model"><h3>Retainer</h3><p>Fester Monatsbetrag für laufenden Vertrieb.</p></div></div>
-  <div class="fit">
-    <h3>Passt für</h3>
-    <p><b>Neue Produkte</b> ohne erste Kunden</p>
-    <p><b>D2C-Marken,</b> die Geschäftskunden wollen</p>
-    <p><b>Neue Märkte</b> in DACH und Europa</p>
+<style>
+/* Zusammenarbeit 2026-12: nutzt Farben, Schrift und Abstaende aus site.css */
+.zm-hero{padding-bottom:clamp(24px,3vw,40px)}
+.zm-eyebrow{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-ink);margin:0 0 14px}
+.zm-hero h1{max-width:14em}
+.zm-hero .lead{font-size:clamp(18px,1.8vw,21px);max-width:38em;margin:22px 0 0;color:var(--ink)}
+.zm-hero .lead+.lead{margin-top:12px;color:var(--mute)}
+.zm-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start}
+.zm-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.zm-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.zm-no{font-size:22px;font-weight:600;color:var(--accent)}
+.zm-ico svg{width:22px;height:22px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+.zm-card h3{font-size:24px}
+.zm-sub{font-weight:600;margin:0}
+.zm-card>p:not(.zm-sub){color:var(--mute);font-size:16px;margin:0}
+.zm-more{border:0;padding:0;margin-top:auto;padding-top:10px}
+.zm-more summary{font-size:15px;font-weight:600;color:var(--blue-ink);justify-content:flex-start;gap:6px;padding:6px 0}
+.zm-more summary::after{font-size:18px}
+.zm-more[open] summary::after{content:"–"}
+.zm-lbl{font-size:13px!important;text-transform:uppercase;letter-spacing:.06em;margin:6px 0 6px!important}
+.zm-more ul,.zm-pship ul,.zm-pay ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:15px}
+.zm-more li::marker,.zm-pship li::marker{color:var(--accent)}
+.zm-pship{margin-top:16px;background:#111;color:#F7F5F0;border-radius:14px;padding:clamp(24px,3.4vw,44px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:start}
+.zm-pship .zm-eyebrow{color:#E8590C}
+.zm-pship h2{color:inherit;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.zm-pship .zm-ico svg{width:28px;height:28px}
+.zm-pship .zm-sub{margin-top:12px;font-size:19px}
+.zm-pship p{color:#d9d4ca;margin:10px 0 0}
+.zm-pship .zm-tone{margin-top:12px;color:#F7F5F0;font-weight:600}
+.zm-pship ul{color:#d9d4ca;font-size:16px;gap:8px}
+.zm-pship .zm-lbl{color:#b3aea4}
+.zm-pay .models{grid-template-columns:repeat(3,minmax(0,1fr))}
+.zm-end{text-align:center}
+.zm-end .wrap{max-width:720px}
+.zm-end p{color:var(--mute);margin:12px 0 24px}
+.zm-end .btn{min-height:56px;padding:0 28px;font-size:18px}
+.zm-end small{display:block;margin-top:12px;color:var(--mute);font-size:14px}
+@media(max-width:1100px){.zm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.zm-pship{grid-template-columns:minmax(0,1fr)}.zm-pay .models{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.zm-grid{grid-template-columns:minmax(0,1fr)}.zm-end .btn{width:100%;font-size:17px;padding:0 16px}}
+</style>
+
+<section class="band zm-hero"><div class="wrap">
+  <p class="zm-eyebrow">Zusammenarbeit</p>
+  <h1>From potential to partnership.</h1>
+  <p class="lead">Jedes Unternehmen steht an einem anderen Punkt. Deshalb beginnt unsere Zusammenarbeit genau dort, wo du Unterstützung benötigst.</p>
+  <p class="lead">Ob du deinen B2B Vertrieb erst aufbauen, neue Geschäftspartner gewinnen oder weitere Märkte erschließen möchtest, gemeinsam finden wir den passenden Weg.</p>
+</div></section>
+
+<section class="band" style="padding-top:0" aria-labelledby="zm-modell"><div class="wrap">
+  <div class="head"><h2 id="zm-modell">Das frank2b Modell</h2><p>Vier Bereiche, kein fester Ablauf. Du steigst dort ein, wo du gerade stehst.</p></div>
+  <div class="zm-grid">
+    <article class="zm-card" aria-labelledby="zm-01"><div class="zm-top"><span class="zm-no">01</span><span class="zm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg></span></div><h3 id="zm-01">Evaluate.</h3><p class="zm-sub">Potenziale erkennen.</p><p>Wir analysieren, wo du stehst, welche Möglichkeiten sich bieten und welcher nächste Schritt sinnvoll ist.</p><details class="zm-more"><summary>Mehr erfahren</summary><p class="zm-lbl">Mögliche Leistungen</p><ul><li>Strategisches Sparring</li><li>Standortbestimmung</li><li>Potenzialanalyse</li><li>Marktanalyse</li><li>Bewertung bestehender Vertriebsstrukturen</li></ul></details></article>
+    <article class="zm-card" aria-labelledby="zm-02"><div class="zm-top"><span class="zm-no">02</span><span class="zm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l8.5 4.5L12 13 3.5 8.5z"></path><path d="M3.5 12.5L12 17l8.5-4.5"></path><path d="M3.5 16.5L12 21l8.5-4.5"></path></svg></span></div><h3 id="zm-02">Build.</h3><p class="zm-sub">Grundlagen schaffen.</p><p>Wir entwickeln die Strategie, Strukturen und Prozesse für einen erfolgreichen B2B Vertrieb.</p><details class="zm-more"><summary>Mehr erfahren</summary><p class="zm-lbl">Mögliche Leistungen</p><ul><li>B2B Vertriebsstrategie</li><li>Go to Market Strategy</li><li>Händlerkonditionen und Vertriebsmodelle</li><li>Vertriebsunterlagen</li><li>Vertriebsprozesse und Strukturen</li></ul></details></article>
+    <article class="zm-card" aria-labelledby="zm-03"><div class="zm-top"><span class="zm-no">03</span><span class="zm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h10v17"></path><path d="M15 6h4v15"></path><path d="M3 21h18"></path><path d="M12 12.5v1"></path></svg></span></div><h3 id="zm-03">Execute.</h3><p class="zm-sub">Türen öffnen.</p><p>Wir bringen deine Produkte in den Markt, identifizieren Geschäftspartner und kommen mit ihnen ins Gespräch.</p><details class="zm-more"><summary>Mehr erfahren</summary><p class="zm-lbl">Mögliche Leistungen</p><ul><li>KI unterstützte Leadgenerierung</li><li>Marktvalidierung</li><li>Händlerakquise</li><li>Distributorenaufbau</li><li>Geschäftsanbahnung</li></ul></details></article>
+    <article class="zm-card" aria-labelledby="zm-04"><div class="zm-top"><span class="zm-no">04</span><span class="zm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg></span></div><h3 id="zm-04">Grow.</h3><p class="zm-sub">Wachstum gestalten.</p><p>Wir entwickeln deinen Vertrieb weiter, erschließen neue Märkte und schaffen nachhaltige Wachstumsmöglichkeiten.</p><details class="zm-more"><summary>Mehr erfahren</summary><p class="zm-lbl">Mögliche Leistungen</p><ul><li>Marktexpansion</li><li>Internationalisierung</li><li>Ausbau bestehender Partnerschaften</li><li>Vertriebsoptimierung</li><li>Weiterentwicklung von Vertriebskanälen</li></ul></details></article>
+  </div>
+  <div class="zm-pship" aria-labelledby="zm-pship-h">
+    <div>
+      <p class="zm-eyebrow">Langfristige Zusammenarbeit</p>
+      <h2 id="zm-pship-h">Partnership.</h2>
+      <p class="zm-sub">Gemeinsam langfristig mehr erreichen.</p>
+      <p>Als dein externer Business Development Partner begleite ich dich kontinuierlich bei der strategischen und operativen Weiterentwicklung deines Vertriebs.</p>
+      <p class="zm-tone">Flexibel. Persönlich. Auf Augenhöhe.</p>
+    </div>
+    <div>
+      <p class="zm-lbl" style="display:flex;justify-content:space-between;align-items:center">Mögliche Leistungen<span class="zm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 10.5l4-4 4 2 3-2.5 3 0 5 4.5"></path><path d="M6.5 6.5l-1 7 6 5.5c.8.7 2 .6 2.6-.2l4.4-5.3"></path><path d="M10.5 8.5l-2 2.5c-.6.8 0 2 1 2 .5 0 1-.2 1.3-.6L13 10"></path></svg></span></p>
+      <ul><li>Kontinuierliche Geschäftsentwicklung</li><li>Operative Vertriebsunterstützung</li><li>Strategisches Sparring</li><li>Weiterentwicklung von Geschäftspartnerschaften</li><li>Erschließung neuer Geschäftsmöglichkeiten</li></ul>
+    </div>
   </div>
 </div></section>
-<section class="band" style="padding-top:0"><div class="wrap">
-  <div class="head"><h2>Häufige Fragen</h2></div>
+
+<section class="band zm-pay" style="background:var(--sage)" aria-labelledby="zm-pay-h"><div class="wrap">
+  <div class="head"><h2 id="zm-pay-h">Flexible Zusammenarbeit. Klare Vereinbarungen.</h2><p>Jedes Unternehmen hat unterschiedliche Anforderungen, Ziele und Ressourcen. Deshalb gibt es bei frank2b keine starren Standardlösungen. Ob gezieltes Sparring, ein klar definiertes Projekt oder eine langfristige Zusammenarbeit, wir finden gemeinsam das passende Modell.</p></div>
+  <div class="models">
+    <div class="model"><h3>Projektbezogen</h3><p>Ein klar definiertes Ziel, ein vereinbarter Leistungsumfang und transparente Konditionen.</p></div>
+    <div class="model"><h3>Erfolgsorientiert</h3><p>Eine Zusammenarbeit, bei der wir unter vereinbarten Voraussetzungen auch den gemeinsamen geschäftlichen Erfolg berücksichtigen.</p></div>
+    <div class="model"><h3>Langfristig</h3><p>Kontinuierliche Unterstützung als externer Business Development Partner mit individuell vereinbarten Leistungen.</p></div>
+  </div>
+</div></section>
+
+<section class="band" aria-labelledby="zm-faq-h"><div class="wrap">
+  <div class="head"><h2 id="zm-faq-h">Häufige Fragen</h2></div>
   <div id="faqs" style="max-width:900px"><details><summary>Schreibst du nur Konzepte?</summary><p>Nein. Ich schreibe keine Konzepte, ich finde Kunden, setze um und übergebe mit Intro.</p></details><details><summary>Auch Endkunden oder E-Commerce?</summary><p>Nein. Mein Fokus ist B2B: Händler, Firmenkunden, Partner und Key Accounts.</p></details><details><summary>In welchen Märkten?</summary><p>Schwerpunkt DACH, darüber hinaus ganz Europa. Auf Deutsch, Englisch und Niederländisch.</p></details><details><summary>Warum gleich die Frage nach dem Budget?</summary><p>Weil es beiden Seiten Zeit spart. Bei knappem Budget geht oft ein erfolgsbasiertes Modell.</p></details><details><summary>Ab wann?</summary><p>Ab sofort. Wählt im Projekt-Check einfach euren Wunschtermin.</p></details></div>
 </div></section>
-<section class="band" style="padding-top:0"><div class="wrap">
-  <div class="endcta">
-  <h2>Bereit für den ersten Schritt? 30 Minuten unverbindlich sprechen.</h2>
-  <div class="ctas"><a class="btn pri js-cal" href="https://calendly.com/frank2b/30min" target="_blank" rel="noopener">30 Minuten sprechen</a></div>
-  </div>
+
+<section class="band zm-end" style="padding-top:0" aria-labelledby="zm-end-h"><div class="wrap">
+  <h2 id="zm-end-h">Wo stehst du gerade?</h2>
+  <p>Finden wir gemeinsam heraus, welcher nächste Schritt für dein Unternehmen sinnvoll ist.</p>
+  <a class="btn pri js-cal" href="https://calendly.com/frank2b/30min" target="_blank" rel="noopener">Unverbindliches Erstgespräch vereinbaren</a>
+  <small>30 Minuten · Persönlich · Unverbindlich</small>
 </div></section>
 </div>
 </main>
