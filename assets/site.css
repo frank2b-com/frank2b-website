@@ -6,7 +6,7 @@
    PICTURE: the brand photo (blue sample on a work table) with a cobalt bar beneath it
    COLOUR and TYPE: near-black #111 on warm off-white #F7F5F0, signal orange #E8590C for bars and actions; Outfit 400/600/700
    LAYOUT: white hero with logo, headline and photo, grey and black bands carry the rest */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#F7F5F0,#121110);--ink:light-dark(#111111,#F7F5F0);--mute:light-dark(#57534c,#b3aea4);
 --petrol:#111111;--petrol-ink:#F7F5F0;--sage:light-dark(#EEEBE3,#1c1a18);
 --card:light-dark(#FCFBF8,#191816);--line:light-dark(#E0DCD2,#2c2a27);--accent:#E8590C;--accent-ink:#111111;--blue-ink:light-dark(#B8440A,#F08A4B)}
@@ -201,7 +201,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 @media(max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.steps4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.steps4{grid-template-columns:minmax(0,1fr)}.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{padding:16px}.tile h3{font-size:17px}.tile:last-child:nth-child(odd){grid-column:1/-1}
 .ctas .btn{flex:1 1 100%}
-.nav nav{display:flex!important;flex-wrap:nowrap;order:3;width:100%;overflow-x:auto;gap:2px;margin:2px -8px 0}.nav nav a{padding:8px 10px;font-size:14px;white-space:nowrap}
+.nav nav{display:flex!important;flex-wrap:nowrap;order:3;width:calc(100% + 12px);overflow-x:auto;gap:0;justify-content:space-between;margin:2px -6px 0}.nav nav a{flex:none;padding:10px 5px;font-size:clamp(13px,3.6vw,14px);white-space:nowrap}.nav nav a[href="/"],.nav nav a[href="/en/"]{display:none}
 .meet{grid-template-columns:minmax(0,1fr)}.meet .portrait{max-width:160px}}
 .figm{display:none}
 @media(max-width:600px){.fig{display:none}.figm{display:block;margin-top:8px}
@@ -266,3 +266,4 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .view{display:block}
 .nav nav a[aria-current=page]{background:var(--sage)}
 .rg-kicker{color:var(--blue-ink)!important}
+@media(max-width:600px){.plan{font-size:14.5px}.plan th,.plan td{padding:9px 6px;overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}}
