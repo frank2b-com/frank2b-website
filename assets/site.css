@@ -1,4 +1,4 @@
-@font-face{font-family:Outfit;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/outfit.woff2) format('woff2')}.legal{max-width:760px}.legal h1,.legal h2{font-size:clamp(32px,4vw,48px);margin-bottom:8px}.legal h3{margin:28px 0 6px}.legal p{margin:0;line-height:1.6}.legal .mute{color:var(--mute)}.legal a{color:var(--blue-ink)}footer a{color:inherit}
+@font-face{font-family:Outfit;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/outfit.woff2) format('woff2')}.legal{max-width:760px}.legal h1,.legal h2{font-size:clamp(26px,7.6vw,48px);margin-bottom:8px}.legal h3{margin:28px 0 6px}.legal p{margin:0;line-height:1.6}.legal .mute{color:var(--mute)}.legal a{color:var(--blue-ink)}footer a{color:inherit}
 
 
 /* VOICE: direct, hands-on, a sales builder who finds customers and hands over, no consultant tone
