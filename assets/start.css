@@ -51,3 +51,28 @@ footer .fl{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-betwe
 .st-hero .btn.big,.cta2 .btn.big{width:100%;padding:0 14px;font-size:17px}.cta2 .act{width:100%}
 .nl-mini .row{flex-direction:row!important}
 }
+
+/* Entwurf Startseite: ruhiger Einstieg, Stufen im Ablauf */
+.st-hero{padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(44px,6vw,88px)}
+.st-hero .wrap{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.st-hero h1{font-size:clamp(38px,4.6vw,62px)}
+.bars{display:flex;align-items:flex-end;justify-content:center;gap:24px;height:360px;padding-right:90px}
+.bars i{width:52px;background:var(--accent);transform:skewX(-18deg);transform-origin:0 100%}
+.bars i:nth-child(1){height:26%;background:var(--ink)}.bars i:nth-child(2){height:48%}.bars i:nth-child(3){height:73%}.bars i:nth-child(4){height:100%}
+.st-where{padding:0 max(5vw,16px) clamp(56px,6vw,88px)}
+.st-where h2{font-size:28px;margin-bottom:20px}
+.st-where .where{grid-template-columns:repeat(4,minmax(0,1fr))}
+.st-where .where a{min-height:200px}.st-where .where b{font-size:24px;line-height:1.2}
+.way-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 48px;margin-bottom:clamp(28px,4vw,48px)}
+.way-h dl{display:flex;gap:40px;margin:0}.way-h dl div{display:flex;flex-direction:column-reverse}
+.way-h dd{margin:0;font-size:44px;line-height:1;font-weight:700;color:#F08A4B}.way-h dt{margin-top:8px;font-size:16px;color:#cfcac0}
+.stairs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:end}
+.stairs li{display:flex;flex-direction:column;padding:24px;border-radius:12px;background:#262421;min-height:210px}
+.stairs li:nth-child(2){min-height:260px}.stairs li:nth-child(3){min-height:310px}
+.stairs li:nth-child(4){min-height:360px;background:var(--accent);color:#111}
+.process .stairs em{font-style:normal;font-weight:600;font-size:16px;color:#F08A4B;margin-bottom:auto;padding-bottom:20px}
+.stairs h3{font-size:26px;margin-bottom:8px}.stairs p{font-size:17px;line-height:1.45;color:#D9D4CA}
+.process .stairs li:nth-child(4) em,.stairs li:nth-child(4) p{color:#111}
+@media(max-width:1000px){.st-where .where{grid-template-columns:repeat(2,minmax(0,1fr))}.stairs{grid-template-columns:repeat(2,minmax(0,1fr))}.stairs li,.stairs li:nth-child(n){min-height:210px}}
+@media(max-width:900px){.st-hero .wrap{grid-template-columns:minmax(0,1fr)}.bars{display:none}}
+@media(max-width:560px){.st-where .where,.stairs{grid-template-columns:minmax(0,1fr)}.st-where .where a,.stairs li:nth-child(n){min-height:130px}.way-h dl{gap:28px}.way-h dd{font-size:38px}}
