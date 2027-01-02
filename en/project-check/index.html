@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Project check: assess your B2B sales | frank2b</title>
-<meta name="description" content="Five questions, two minutes: tell me what you sell and which business customers you are looking for. I will get back to you within two working days, or book 30 minutes right away.">
+<meta name="description" content="Five questions, two minutes: see right away which module fits your B2B sales, what it costs and where you can start.">
 <link rel="canonical" href="https://frank2b.com/en/project-check/">
 <link rel="alternate" hreflang="de" href="https://frank2b.com/projekt-check/">
 <link rel="alternate" hreflang="en" href="https://frank2b.com/en/project-check/">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://frank2b.com/en/project-check/">
 <meta property="og:title" content="Project check: assess your B2B sales | frank2b">
-<meta property="og:description" content="Five questions, two minutes: tell me what you sell and which business customers you are looking for. I will get back to you within two working days, or book 30 minutes right away.">
+<meta property="og:description" content="Five questions, two minutes: see right away which module fits your B2B sales, what it costs and where you can start.">
 <meta property="og:image" content="https://frank2b.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
 
 
 <link rel="preload" href="/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=20261229">
+<link rel="stylesheet" href="/assets/site.css?v=20270102">
 
 </head>
 <body>
@@ -44,7 +44,7 @@
   <div>
     <div class="head">
       <h1 style="font-size:clamp(32px,4vw,48px)">Project check</h1>
-      <p>Five questions, two minutes. I will get back to you within two working days.</p>
+      <p>Five questions, two minutes. You then see right away which module suits you, plus two tips to get going.</p>
     </div>
     <div class="direct">
       <div><span>First call together</span><a class="js-cal" href="https://calendly.com/frank2b/30min" target="_blank" rel="noopener">Book a 30-minute call</a></div>
@@ -56,14 +56,14 @@
   <form id="f" name="projekt-check" method="POST" novalidate>
     <input type="hidden" name="form-name" value="projekt-check">
     <p hidden><label>Do not fill in <input name="bot-field"></label></p>
-    <input type="hidden" name="wen"><input type="hidden" name="bereiche"><input type="hidden" name="tempo">
-    <fieldset><legend>Who do you need?</legend><div class="chips" data-type="radio" data-name="wen" data-opts="Find out who our customers could be|Someone to build B2B from scratch|Support for our team|Interim sales"><label class="chip"><input type="radio" name="_wen" value="Find out who our customers could be" id="wen0"><span>Find out who our customers could be</span></label><label class="chip"><input type="radio" name="_wen" value="Someone to build B2B from scratch" id="wen1"><span>Someone to build B2B from scratch</span></label><label class="chip"><input type="radio" name="_wen" value="Support for our team" id="wen2"><span>Support for our team</span></label><label class="chip"><input type="radio" name="_wen" value="Interim sales" id="wen3"><span>Interim sales</span></label></div></fieldset>
-    <fieldset><legend>Which areas?</legend><div class="chips" data-type="checkbox" data-name="bereiche" data-opts="Find target customers & use cases|Retailers & resellers|Business customers|Cooperation partners|Key accounts|Market entry DACH / Europe|Process & CRM"><label class="chip"><input type="checkbox" name="_bereiche" value="Find target customers &amp; use cases" id="bereiche0"><span>Find target customers &amp; use cases</span></label><label class="chip"><input type="checkbox" name="_bereiche" value="Retailers &amp; resellers" id="bereiche1"><span>Retailers &amp; resellers</span></label><label class="chip"><input type="checkbox" name="_bereiche" value="Business customers" id="bereiche2"><span>Business customers</span></label><label class="chip"><input type="checkbox" name="_bereiche" value="Cooperation partners" id="bereiche3"><span>Cooperation partners</span></label><label class="chip"><input type="checkbox" name="_bereiche" value="Key accounts" id="bereiche4"><span>Key accounts</span></label><label class="chip"><input type="checkbox" name="_bereiche" value="Market entry DACH / Europe" id="bereiche5"><span>Market entry DACH / Europe</span></label><label class="chip"><input type="checkbox" name="_bereiche" value="Process &amp; CRM" id="bereiche6"><span>Process &amp; CRM</span></label></div></fieldset>
-    <fieldset><legend>What should be achieved in the next 4–12 weeks?</legend><div class="chips" data-type="radio" data-name="tempo" data-opts="Clarity on who our customers are|First conversations with customers|First deals|Still open"><label class="chip"><input type="radio" name="_tempo" value="Clarity on who our customers are" id="tempo0"><span>Clarity on who our customers are</span></label><label class="chip"><input type="radio" name="_tempo" value="First conversations with customers" id="tempo1"><span>First conversations with customers</span></label><label class="chip"><input type="radio" name="_tempo" value="First deals" id="tempo2"><span>First deals</span></label><label class="chip"><input type="radio" name="_tempo" value="Still open" id="tempo3"><span>Still open</span></label></div></fieldset>
+    <input type="hidden" name="stand"><input type="hidden" name="wen"><input type="hidden" name="vorhanden">
+    <fieldset><legend>Where are you right now?</legend><div class="chips"><label class="chip"><input type="radio" name="_stand" value="Good product, but no retailers yet" data-k="neu" id="stand0" required><span>Good product, but no retailers yet</span></label><label class="chip"><input type="radio" name="_stand" value="Terms or sales documents are missing" data-k="konditionen" id="stand1" required><span>Terms or sales documents are missing</span></label><label class="chip"><input type="radio" name="_stand" value="All set, I just need the contacts" data-k="kontakte" id="stand2" required><span>All set, I just need the contacts</span></label><label class="chip"><input type="radio" name="_stand" value="Retailers don’t reorder" data-k="nachbestellung" id="stand3" required><span>Retailers don’t reorder</span></label><label class="chip"><input type="radio" name="_stand" value="I need someone for ongoing sales" data-k="laufend" id="stand4" required><span>I need someone for ongoing sales</span></label><label class="chip"><input type="radio" name="_stand" value="I don’t know yet" data-k="unklar" id="stand5" required><span>I don’t know yet</span></label></div></fieldset>
+    <fieldset><legend>Who do you want to win? <span class="opt">choose any</span></legend><div class="chips"><label class="chip"><input type="checkbox" name="_wen" value="Retailers &amp; specialist shops" data-k="haendler" id="wen0"><span>Retailers &amp; specialist shops</span></label><label class="chip"><input type="checkbox" name="_wen" value="Chains &amp; key accounts" data-k="key" id="wen1"><span>Chains &amp; key accounts</span></label><label class="chip"><input type="checkbox" name="_wen" value="Business customers" data-k="firmen" id="wen2"><span>Business customers</span></label><label class="chip"><input type="checkbox" name="_wen" value="Cooperation partners" data-k="partner" id="wen3"><span>Cooperation partners</span></label><label class="chip"><input type="checkbox" name="_wen" value="I don’t know yet" data-k="unklar" id="wen4"><span>I don’t know yet</span></label></div></fieldset>
+    <fieldset><legend>What do you already have? <span class="opt">choose any</span></legend><div class="chips"><label class="chip"><input type="checkbox" name="_vorhanden" value="Trade price list" data-k="preise" id="vorhanden0"><span>Trade price list</span></label><label class="chip"><input type="checkbox" name="_vorhanden" value="Product documents &amp; images" data-k="unterlagen" id="vorhanden1"><span>Product documents &amp; images</span></label><label class="chip"><input type="checkbox" name="_vorhanden" value="First retailers" data-k="haendler" id="vorhanden2"><span>First retailers</span></label><label class="chip"><input type="checkbox" name="_vorhanden" value="None of these yet" data-k="nichts" id="vorhanden3"><span>None of these yet</span></label></div></fieldset>
     <div class="row2">
       <label for="s">When should it start?<input id="s" name="start" type="date"></label>
       <label for="b">What is your budget?
-        <select id="b" name="budget"><option value="">Please choose</option><option>up to €1,500</option><option>€1,500 – 5,000</option><option>€5,000 – 15,000</option><option>€15,000 – 40,000</option><option>over €40,000</option><option>Success-based preferred</option><option>Still open</option></select>
+        <select id="b" name="budget"><option value="">Please choose</option><option data-k="klein">up to €500</option><option>€500 – 1,500</option><option>€1,500 – 5,000</option><option>over €5,000</option><option data-k="monat">Monthly, plus commission</option><option>Still open</option></select>
       </label>
     </div>
     <div class="row2">
@@ -72,10 +72,20 @@
     </div>
     <label for="e">E-Mail<input id="e" name="email" type="email" autocomplete="email" required></label>
     <label for="m">What do you sell today, and to whom? <span class="opt">optional</span><textarea id="m" name="nachricht" placeholder="For example: We sell our natural cosmetics in our own online shop and want to get into specialist retail in Austria and Germany."></textarea></label>
-    <button class="btn pri" type="submit">Send project check</button>
+    <button class="btn pri" type="submit">See my suggestion</button>
+    <p class="opt">Your details are sent to me by e-mail. I will get back to you within two working days. More in the <a href="/en/privacy/">privacy policy</a>.</p>
     <p class="ok" id="err" role="alert">Sorry, that did not work. Please write to me directly at <a href="mailto:info@frank2b.com">info@frank2b.com</a>.</p>
-    <p class="ok" id="ok" role="status">Thank you! Your details have reached me. I will get back to you shortly.</p>
   </form>
+  <div class="res" id="res" hidden>
+    <p class="thx" role="status">Thank you! Your details have reached me. I will get back to you within two working days.</p>
+    <h2 id="r-h" tabindex="-1">My suggestion for you</h2>
+    <div class="r-box"><div class="r-top"><b id="r-mod"></b><div><b id="r-price"></b><small id="r-unit"></small></div></div>
+    <p id="r-why"></p><ul id="r-list"></ul><p class="nx" id="r-next"></p></div>
+    <div id="r-notes"></div>
+    <h3>Two tips on where to start</h3><ol id="r-tips"></ol>
+    <div class="r-act"><a class="btn pri js-cal" href="https://calendly.com/frank2b/30min" target="_blank" rel="noopener">Book a 30-minute call</a><a href="/en/working-together/">See all modules</a></div>
+    <p class="nt">This suggestion is a first, non-binding assessment based on your answers. We agree scope and price in our call, before we begin. Prices exclude VAT where applicable.</p>
+  </div>
 </div></section>
 </div>
 </main>
@@ -94,21 +104,7 @@
   <span><a href="/en/guide/">Guide</a> · <a href="/en/imprint/">Legal notice</a> · <a href="/en/privacy/">Privacy</a></span>
   <span>building business. opening doors.</span>
 </div></footer>
-<script>
-{
-if(document.getElementById('f')){
-{const sd=document.getElementById('s'),t=new Date();sd.min=new Date(t.getTime()-t.getTimezoneOffset()*6e4).toISOString().slice(0,10)}
-const f=document.getElementById('f'),ok=document.getElementById('ok');
-f.addEventListener('submit',async e=>{e.preventDefault();if(!f.reportValidity())return;
-['wen','bereiche','tempo'].forEach(n=>{f.elements[n].value=[...f.querySelectorAll('input[name="_'+n+'"]:checked')].map(i=>i.value).join(', ')});
-const btn=f.querySelector('button[type=submit]');btn.disabled=true;document.getElementById('err').classList.remove('show');
-const d={access_key:'dab11794-0c93-44b5-9b9d-b8a1b5e0a846',from_name:'frank2b Website',botcheck:''};for(const [k,v] of new FormData(f)){if(!k.startsWith('_')&&k!=='form-name'&&k!=='bot-field')d[k]=v}if(f.elements['bot-field']&&f.elements['bot-field'].value)return;d.subject='Neuer Projekt-Check: '+(d.firma||d.name||d.email);d.replyto=d.email;
-try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});if(!r.ok)throw 0;ok.classList.add('show');f.reset()}
-catch(_){document.getElementById('err').classList.add('show');btn.disabled=false}});
-}
-
-}
-</script>
+<script src="/assets/check.js?v=20270102"></script>
 <script>(()=>{const f=document.getElementById('nl'),m=document.getElementById('nl-msg');f.addEventListener('submit',async e=>{e.preventDefault();m.className='msg';if(!f.email.value||!f.email.checkValidity()||!f.einwilligung.checked){m.textContent='Please enter your e-mail address and tick the box.';m.className='msg show bad';return}if(f.elements['bot-field']&&f.elements['bot-field'].value)return;const d={access_key:'dab11794-0c93-44b5-9b9d-b8a1b5e0a846',from_name:'frank2b Website',subject:'Neue Newsletter-Anmeldung: '+f.email.value,email:f.email.value,sprache:(f.elements.sprache&&f.elements.sprache.value)||document.documentElement.lang,einwilligung:'ja',zeitpunkt:new Date().toISOString(),botcheck:''};try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});if(!r.ok)throw 0;m.textContent='Thank you! Your sign-up has arrived.';m.className='msg show';f.reset()}catch(_){m.textContent='Sorry, that did not work. Please write to me at info@frank2b.com.';m.className='msg show bad'}})})()</script>
 <script src="/assets/a.js" defer></script>
 </body>
